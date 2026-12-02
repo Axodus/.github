@@ -19,16 +19,16 @@ maintained in [`Axodus/Documentation`](https://github.com/Axodus/Documentation).
 ## Current portfolio review
 
 The latest bounded organization summary is the
-[`2026-09-25 Weekly Portfolio Review`](WEEKLY_PORTFOLIO_REVIEW_2026-09-25.md).
+[`2026-11-20 Weekly Portfolio Review`](WEEKLY_PORTFOLIO_REVIEW_2026-11-20.md).
 It records portfolio direction and known validation gaps without implying
 production or execution authority.
 
-## Portfolio development snapshot
+## Development milestones
 
-The public [Portfolio Development Snapshot](PORTFOLIO_PROGRESS_2026-09-07.md)
-provides a bounded, evidence-based view of the assessed Axodus nuclei. It is a
-development-evidence artifact and must not be interpreted as a production,
-financial, or execution authorization.
+The [public milestone tracker](https://docs.axodus.country/#portfolio-milestones-title)
+shows recent results by program, their evidence, and the next steps. The
+[September development snapshot](PORTFOLIO_PROGRESS_2026-09-07.md) records the
+historical functional completeness baseline.
 
 ## Communication standard
 

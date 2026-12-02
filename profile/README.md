@@ -49,7 +49,7 @@ its implementation, local constraints, validation commands, and delivery
 history.
 
 The current bounded portfolio summary is available in the
-[`2026-09-25 Weekly Portfolio Review`](../WEEKLY_PORTFOLIO_REVIEW_2026-09-25.md).
+[`2026-11-20 Weekly Portfolio Review`](../WEEKLY_PORTFOLIO_REVIEW_2026-11-20.md).
 
 Repository visibility does not imply equal maturity or production readiness.
 Axodus includes governed documentation, independent implementations, research,
@@ -58,15 +58,12 @@ wallet signing, autonomous governance, token issuance, contract writes, and
 other sensitive capabilities require explicit evidence and authorization in
 their owning domains.
 
-## Development snapshot
+## Development milestones
 
-[![Axodus portfolio development snapshot](assets/portfolio-development-snapshot-2026-09-07.png)](../PORTFOLIO_PROGRESS_2026-09-07.md)
-
-The latest development snapshot covers 14 nuclei with comparable evidence and
-reports a **56.8%** equal-weight functional-completeness baseline. It describes
-documented implementation and validation evidence, not production readiness,
-financial authority, or execution status. [Read the methodology and bounded
-portfolio context.](../PORTFOLIO_PROGRESS_2026-09-07.md)
+Follow [development milestones by program](https://docs.axodus.country/#portfolio-milestones-title)
+to see what moved forward, the evidence behind each result, and what comes next.
+The [progress guide](https://docs.axodus.country/overview/portfolio-development-progress)
+explains the milestone criteria and the accepted capability baseline.
 
 ## Participation
 
