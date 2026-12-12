@@ -34,3 +34,18 @@ The supplemental window also found activity in Defi and Governance that began be
 ## Boundaries
 
 Production, capital, credentials, signing, live trading, treasury execution, and on-chain operations remain separately gated. This report does not claim production readiness, external publication, authenticated Binance access, or authority expansion. No product repositories are published by this review.
+
+## Subsequent public development update — 12 December 2026
+
+Trading added a repeatable Sentinel manual M30 analysis package on the
+`codex/sentinel-run-analysis` branch. The package includes a release builder,
+installer, runbook, hashes, and fixture-based HTTP/runtime and installer
+tests. The runbook says its checks use fixtures; real systemd activation,
+kernel enforcement, and market traffic were not part of that validation. The
+branch is one commit ahead of `dev` and has not been merged. Reproduction
+requires the exact pinned Watchdog Continuous R1 archive held by the operator.
+See the [source commit](https://github.com/Axodus/Trading/commit/c193992cf6dd4d3255a71a305852ad5d8ade85cb)
+and the [public milestone tracker](https://docs.axodus.country/#portfolio-milestones-title).
+
+This is an implemented DEV candidate, not DEV acceptance or production
+release. The frozen v1 capability score remains unchanged.
