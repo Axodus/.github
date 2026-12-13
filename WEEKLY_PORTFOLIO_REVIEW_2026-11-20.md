@@ -49,3 +49,29 @@ and the [public milestone tracker](https://docs.axodus.country/#portfolio-milest
 
 This is an implemented DEV candidate, not DEV acceptance or production
 release. The frozen v1 capability score remains unchanged.
+
+## Subsequent portfolio update — 13 December 2026
+
+- **Trading / Sentinel Run Analysis.** [PR #4](https://github.com/Axodus/Trading/pull/4)
+  merged the repeatable manual M30 successor into `dev`. Its recorded fixture
+  validation reports five HTTP/runtime and eight installer tests passed. Host
+  activation and market traffic were not tested. The exact pinned predecessor
+  archive is now available in the Sentinel repository for the documented
+  operator verification.
+- **Trading / Phase 2 review tooling.** [PR #5](https://github.com/Axodus/Trading/pull/5)
+  published the synthetic offline builder and evaluator fixtures. The record
+  reports 38 scoped tests passed and a disposable build smoke; no model was
+  trained or evaluated in that change.
+- **ACS / SLM infrastructure.** [PR #3](https://github.com/Axodus/ACS/pull/3)
+  merged five draft qualification guides. They remain
+  `PRE_RC_NON_PRODUCTION`; validation covered static documentation review,
+  with no GPU benchmark or runtime integration.
+- **Sentinel.** [PR #1](https://github.com/Axodus/Sentinel/pull/1) established
+  the standalone product repository and merged the R1 runtime, Compass
+  variants, fixture entry point, release tools, provenance and operator
+  guides. The review generated a Vercel preview; this does not establish
+  production deployment or live market operation.
+
+These are intermediate implementation, definition and fixture-validation
+results. They do not change the frozen v1 capability score or imply production
+acceptance.

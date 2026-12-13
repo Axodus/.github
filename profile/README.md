@@ -36,6 +36,7 @@ through shared governance principles and reviewable contracts.
 | DeFi | Modular DeFi, treasury, vault, and strategy research | [`Axodus/Defi`](https://github.com/Axodus/Defi) |
 | DEX | Exchange, liquidity, routing, and execution architecture | [`Axodus/Dex`](https://github.com/Axodus/Dex) |
 | Trading | Trading systems, risk controls, and strategy lifecycle | [`Axodus/Trading`](https://github.com/Axodus/Trading) |
+| Sentinel | Market monitoring, screening, and strategy qualification without trade execution | [`Axodus/Sentinel`](https://github.com/Axodus/Sentinel) |
 | Marketplace | Products, services, assets, and commercial exchange | [`Axodus/Marketplace`](https://github.com/Axodus/Marketplace) |
 | Mining | Mining, validation, infrastructure, and reward accounting | [`Axodus/Mining`](https://github.com/Axodus/Mining) |
 | Lottery | Governed lottery and verifiable draw research | [`Axodus/Lottery`](https://github.com/Axodus/Lottery) |
@@ -48,8 +49,9 @@ security guidance, and status interpretation. Visit a nucleus repository for
 its implementation, local constraints, validation commands, and delivery
 history.
 
-The current bounded portfolio summary is available in the
-[`2026-11-20 Weekly Portfolio Review`](../WEEKLY_PORTFOLIO_REVIEW_2026-11-20.md).
+The bounded portfolio summary is available in the
+[`2026-11-20 Weekly Portfolio Review`](../WEEKLY_PORTFOLIO_REVIEW_2026-11-20.md),
+with public development updates through 13 December.
 
 Repository visibility does not imply equal maturity or production readiness.
 Axodus includes governed documentation, independent implementations, research,
