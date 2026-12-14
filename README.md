@@ -20,7 +20,7 @@ maintained in [`Axodus/Documentation`](https://github.com/Axodus/Documentation).
 
 The latest bounded organization summary is the
 [`2026-11-20 Weekly Portfolio Review`](WEEKLY_PORTFOLIO_REVIEW_2026-11-20.md),
-with subsequent public development updates through 13 December. It records
+with subsequent public development updates through 14 December. It records
 portfolio direction and validation boundaries without implying production or
 execution authority.
 

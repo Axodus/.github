@@ -75,3 +75,22 @@ release. The frozen v1 capability score remains unchanged.
 These are intermediate implementation, definition and fixture-validation
 results. They do not change the frozen v1 capability score or imply production
 acceptance.
+
+## Subsequent Sentinel update — 14 December 2026
+
+The public `codex/compass-m30-watch-shadow` branch records two bounded
+results. First, a finite read-only M5 WebSocket probe delivered 17 of 17
+compatible final frames at each of three closes to an isolated browser, with
+no invalid or duplicate frames and no REST requests. This is transport and
+rendering evidence only; it does not establish eligibility for the new M30
+round or a shadow decision.
+
+Second, the synthetic Compass replay matched 42 of 42 rows against the
+unchanged REST reference. At a synthetic M30 rollover, it reused the 42
+available bars, made no additional reads, and matched all 42 repair-path
+decisions. The branch has no pull request and is not merged to `main`. Live
+M30 receipt timing, an integrated collector handoff, and the approved DEV
+route remain unverified. See the [public source commit](https://github.com/Axodus/Sentinel/commit/d2a08b1d96265cdb9e90c29e1e8387919a21a5b8)
+and the [milestone tracker](https://docs.axodus.country/#portfolio-milestones-title).
+
+The frozen v1 capability score remains unchanged.

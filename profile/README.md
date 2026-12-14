@@ -51,7 +51,7 @@ history.
 
 The bounded portfolio summary is available in the
 [`2026-11-20 Weekly Portfolio Review`](../WEEKLY_PORTFOLIO_REVIEW_2026-11-20.md),
-with public development updates through 13 December.
+with public development updates through 14 December.
 
 Repository visibility does not imply equal maturity or production readiness.
 Axodus includes governed documentation, independent implementations, research,
