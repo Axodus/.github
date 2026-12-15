@@ -94,3 +94,18 @@ route remain unverified. See the [public source commit](https://github.com/Axodu
 and the [milestone tracker](https://docs.axodus.country/#portfolio-milestones-title).
 
 The frozen v1 capability score remains unchanged.
+
+## Portfolio evidence review — 15 December 2026
+
+The [public Sentinel shadow branch](https://github.com/Axodus/Sentinel/commit/0eccf49fe676910a988c9de22eea8f8a2d0f720a)
+adds an integrated offline rehearsal builder, protected prior-close
+projection and scoped preflight, followed by a bounded integrated market
+session prototype. The [rehearsal source](https://github.com/Axodus/Sentinel/commit/3b5be5051869c5c60aeafeb6e5bb12054f1984fc)
+documents synthetic inputs and the protected preflight boundary. The
+prototype includes explicit stream routes and metered warmup. These are
+implemented candidates; live market transit, host authorization and
+integrated M30 decisions remain unverified. The branch has no open pull
+request and is not merged to main.
+
+The [milestone tracker](https://docs.axodus.country/#portfolio-milestones-title)
+retains earlier results and the accepted v1 capability score remains 71.6%.
