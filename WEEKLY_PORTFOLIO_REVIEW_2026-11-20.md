@@ -109,3 +109,17 @@ request and is not merged to main.
 
 The [milestone tracker](https://docs.axodus.country/#portfolio-milestones-title)
 retains earlier results and the accepted v1 capability score remains 71.6%.
+
+## Portfolio evidence review — 17 December 2026
+
+Sentinel merged its [portable V3 DEV package](https://github.com/Axodus/Sentinel/pull/2),
+[M5 shadow](https://github.com/Axodus/Sentinel/pull/4),
+[M30 shadow](https://github.com/Axodus/Sentinel/pull/5), and
+[gated PAPER_M1 relay](https://github.com/Axodus/Sentinel/pull/6).
+The portable package reports disposable synthetic verification. The relay
+remains subject to separate authorization; merging does not arm a trial.
+
+Trading merged its [paired Compass paper consumer](https://github.com/Axodus/Trading/pull/6).
+Its guide describes offline verification and states no six-hour run started.
+The [milestone tracker](https://docs.axodus.country/#portfolio-milestones-title)
+retains prior results. The accepted v1 baseline remains 71.6%.
