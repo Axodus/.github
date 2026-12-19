@@ -123,3 +123,13 @@ Trading merged its [paired Compass paper consumer](https://github.com/Axodus/Tra
 Its guide describes offline verification and states no six-hour run started.
 The [milestone tracker](https://docs.axodus.country/#portfolio-milestones-title)
 retains prior results. The accepted v1 baseline remains 71.6%.
+
+## Portfolio evidence review — 19 December 2026
+
+[Trading PR #7](https://github.com/Axodus/Trading/pull/7) merged a scoped
+read-only White Rabbit M30 qualification reader into dev. The PR reports
+one focused test and syntax and diff checks passed. The reader is opt-in,
+requires a separately authorized projection and denies entry. No live
+service or paper session was tested. See the
+[public milestone tracker](https://docs.axodus.country/#portfolio-milestones-title).
+The accepted v1 score remains 71.6%.
