@@ -133,3 +133,14 @@ requires a separately authorized projection and denies entry. No live
 service or paper session was tested. See the
 [public milestone tracker](https://docs.axodus.country/#portfolio-milestones-title).
 The accepted v1 score remains 71.6%.
+
+## Portfolio evidence review — 22 December 2026
+
+Trading merged the [read-only Dashboard](https://github.com/Axodus/Trading/pull/8)
+and the [gated White Rabbit M1 DEV kit](https://github.com/Axodus/Trading/pull/9).
+The PRs report local build and offline configuration checks. The kit keeps
+execution and external access closed by default. Source availability and
+operational authorization remain separate from the merge.
+
+The [milestone tracker](https://docs.axodus.country/#portfolio-milestones-title)
+records both results. The accepted v1 score remains 71.6%.
